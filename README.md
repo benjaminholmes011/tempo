@@ -19,6 +19,7 @@ It works on a computer or a phone. Your progress is saved in your own browser.
 ## Credits
 
 - Opening names and common moves: [Lichess open database](https://database.lichess.org/)
+- Chess pieces: [MPChess](https://github.com/chupinmaxime/mpchess) by Maxime Chupin, [GPL 3 or later](LICENSE-mpchess.txt)
 - Silhouette piece icons: [Font Awesome Free](https://fontawesome.com/license/free), CC BY 4.0
 - Chess set models in the home page videos: [Poly Haven](https://polyhaven.com/)
 - Video lessons are played from YouTube and belong to their creators

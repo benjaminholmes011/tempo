@@ -1,5 +1,6 @@
 'use strict';
-const imagePiece=p=>p==='.'?'':'<span class="uploaded-piece">'+(DATA.pieces[p]||'')+'</span>';
+const imagePiece=p=>p==='.'?'':`<img class="uploaded-piece" draggable="false" alt="" src="${ENGINE_ASSETS[`pieces/${color(p)}${p.toLowerCase()}.png`]}">`;
+const oldGlyph=glyph;glyph=function(p,a=store.appearance){return a.pieces==='classic'?imagePiece(p):oldGlyph(p,a)};
 if(store.appearance.arrow==='#2c8864'){store.appearance.arrow='#258bd2';save()}
 // Coordinates in the 800-unit board viewBox. The long leg comes first.
 function arrowMarkup(move,o,paint=store.appearance.arrow){
