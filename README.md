@@ -18,6 +18,8 @@ It works on a computer or a phone. Your progress is saved in your own browser.
 
 ## Credits
 
+Product design and direction by Benjamin Holmes. Built with the help of OpenAI Codex.
+
 - Opening names and common moves: [Lichess open database](https://database.lichess.org/)
 - Chess pieces: the standard [Lichess](https://github.com/lichess-org/lila/tree/master/public/piece/cburnett) set by [Colin M.L. Burnett](https://en.wikipedia.org/wiki/User:Cburnett), [GPL 2 or later](LICENSE-lichess-pieces.txt)
 - Silhouette piece icons: [Font Awesome Free](https://fontawesome.com/license/free), CC BY 4.0
