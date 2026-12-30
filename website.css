@@ -1,10 +1,12 @@
-/* Changes that only the public website has. */
+/* Board letters and numbers outside the board. */
 
 /* The board shrinks by the width of the labels, so the whole block keeps its size. */
 .board-wrap.coordinate-outside{--gutter:22px;width:calc(100% - var(--gutter))!important;margin:0 0 var(--gutter) var(--gutter)!important;overflow:visible!important}
 .board-wrap.coordinate-outside .square .coord{display:grid;place-items:center;margin:0;padding:0;background:none;color:var(--text,#f1f5ef);text-shadow:none;font:600 clamp(11px,1vw,14px)/1 system-ui,sans-serif}
 .board-wrap.coordinate-outside .square .rank{inset:0 auto 0 calc(var(--gutter)*-1);width:var(--gutter)}
 .board-wrap.coordinate-outside .square .file{inset:auto 0 calc(var(--gutter)*-1) 0;height:var(--gutter)}
+/* Theater stays dark in light mode. */
+body .yt-wide .theater-board .board-wrap.coordinate-outside .square .coord{color:#f6f9fb}
 
 /* Opening cards. */
 .labeled-diagram{display:grid;grid-template:minmax(0,1fr) 15px/15px minmax(0,1fr);width:100%;aspect-ratio:1;padding:5px 5px 0 0;box-sizing:border-box;background:var(--bg,#000)}

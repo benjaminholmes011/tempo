@@ -1,7 +1,7 @@
-// Changes that only the public website has. Loaded after app.js and before engine-ui.js.
+// Board letters and numbers outside the board. Loaded after app.js and before engine-ui.js.
 
 // Letters and numbers sit outside the board. The one-time step also moves them
-// for visitors whose browser saved the older setting.
+// for anyone whose browser saved the older setting.
 AP_DEFAULT.coordPosition = 'outside'
 if (!localStorage.getItem('tempo.coords.outside.v1')) {
   store.appearance.coordPosition = 'outside'
